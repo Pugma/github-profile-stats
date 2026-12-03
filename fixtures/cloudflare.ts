@@ -14,6 +14,7 @@ export function executionContext(overrides: Partial<ExecutionContext> = {}): Exe
       return unexpectedCloudflareCall();
     },
     abort: unexpectedCloudflareCall,
+    mapVirtualHost: unexpectedCloudflareCall,
     ...overrides,
   };
 }
