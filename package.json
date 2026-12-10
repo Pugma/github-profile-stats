@@ -20,7 +20,7 @@
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "^2.0.0-rc.7",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "cf": "^1.0.0-rc.7",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
