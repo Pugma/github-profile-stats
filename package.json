@@ -15,7 +15,7 @@
     "test:watch": "vitest"
   },
   "dependencies": {
-    "hono": "^5.0.4",
+    "hono": "^5.0.6",
     "valibot": "^1.6.0"
   },
   "devDependencies": {
